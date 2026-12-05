@@ -1,0 +1,187 @@
+{
+ "Tab 38": {
+  "sheet": "Tab 38",
+  "title": "April 5 - May 2",
+  "date_range": {
+   "start": "2024-04-07",
+   "end": "2024-04-20"
+  },
+  "people": [
+   {
+    "name": "PERSON0, X",
+    "contact": [
+     "C: 555-7591",
+     "P: TXT"
+    ],
+    "shifts": [
+     {
+      "date": "2024-04-07",
+      "code": "MC",
+      "shift_type": "night",
+      "category": "location",
+      "meaning": "Mid City",
+      "start": "19:30",
+      "end": "08:00",
+      "crosses_midnight": true,
+      "available": true
+     },
+     {
+      "date": "2024-04-09",
+      "code": "JD",
+      "shift_type": "night",
+      "category": "status",
+      "meaning": "Jury duty",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2024-04-11",
+      "code": "NRP",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "NRP course (Neonatal Resuscitation Program)",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2024-04-11",
+      "code": "T",
+      "shift_type": "midshift",
+      "category": "location",
+      "meaning": "Triage",
+      "start": "07:30",
+      "end": "18:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2024-04-17",
+      "code": "JD",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "Jury duty",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     }
+    ],
+    "unavailable": [],
+    "notes": [
+     {
+      "date": null,
+      "text": "note 0"
+     },
+     {
+      "date": "2024-04-17",
+      "text": "x"
+     }
+    ]
+   },
+   {
+    "name": "PERSON1, X",
+    "contact": [
+     "C: 555-6860",
+     "P: TXT"
+    ],
+    "shifts": [
+     {
+      "date": "2024-04-07",
+      "code": "MC",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Mid City",
+      "start": "08:00",
+      "end": "17:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2024-04-10",
+      "code": "T",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Triage",
+      "start": "07:30",
+      "end": "18:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2024-04-11",
+      "code": "T",
+      "shift_type": "midshift",
+      "category": "location",
+      "meaning": "Triage",
+      "start": "07:30",
+      "end": "18:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2024-04-13",
+      "code": "UL",
+      "shift_type": "night",
+      "category": "unknown",
+      "meaning": null,
+      "start": "19:30",
+      "end": "08:00",
+      "crosses_midnight": true,
+      "available": true
+     },
+     {
+      "date": "2024-04-15",
+      "code": "HC",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Hillcrest",
+      "start": "07:00",
+      "end": "19:30",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2024-04-17",
+      "code": "HC",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Hillcrest",
+      "start": "07:00",
+      "end": "19:30",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2024-04-20",
+      "code": "NRP",
+      "shift_type": "night",
+      "category": "status",
+      "meaning": "NRP course (Neonatal Resuscitation Program)",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     }
+    ],
+    "unavailable": [],
+    "notes": [
+     {
+      "date": "2024-04-12",
+      "text": "long free text here"
+     },
+     {
+      "date": null,
+      "text": "away"
+     }
+    ]
+   }
+  ],
+  "warnings": [
+   "title 'April 5 - May 2' (row 1) states no usable year; the DAY row matches 2024, using that instead of 2026"
+  ]
+ }
+}

@@ -1,0 +1,572 @@
+{
+ "Tab 42": {
+  "sheet": "Tab 42",
+  "title": "April 5 - May 2",
+  "date_range": {
+   "start": "2026-01-22",
+   "end": "2026-02-18"
+  },
+  "people": [
+   {
+    "name": "PERSON0, X",
+    "contact": [
+     "C: 555-1679"
+    ],
+    "shifts": [
+     {
+      "date": "2026-01-22",
+      "code": "CNV",
+      "shift_type": "night",
+      "category": "location",
+      "meaning": "Convoy",
+      "start": "19:30",
+      "end": "08:00",
+      "crosses_midnight": true,
+      "available": true
+     },
+     {
+      "date": "2026-01-26",
+      "code": "E",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "Education",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-01-28",
+      "code": "BC",
+      "shift_type": "midshift",
+      "category": "location",
+      "meaning": "Birth Center",
+      "start": "07:30",
+      "end": "20:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-02-02",
+      "code": "CV",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Convoy",
+      "start": "08:00",
+      "end": "17:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-02-03",
+      "code": "UL",
+      "shift_type": "day",
+      "category": "unknown",
+      "meaning": null,
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-02-05",
+      "code": "x",
+      "shift_type": "day",
+      "category": "unknown",
+      "meaning": null,
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-02-06",
+      "code": "T",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Triage",
+      "start": "07:30",
+      "end": "18:00",
+      "crosses_midnight": false,
+      "available": false
+     },
+     {
+      "date": "2026-02-08",
+      "code": "NTAS",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "NTAS",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-02-09",
+      "code": "bc",
+      "shift_type": "night",
+      "category": "location",
+      "meaning": "Birth Center",
+      "start": "19:30",
+      "end": "08:00",
+      "crosses_midnight": true,
+      "available": true
+     },
+     {
+      "date": "2026-02-10",
+      "code": "MC",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Mid City",
+      "start": "08:00",
+      "end": "17:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-02-11",
+      "code": "BDay",
+      "shift_type": "night",
+      "category": "status",
+      "meaning": "Birthday request (off)",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-02-14",
+      "code": "HC",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Hillcrest",
+      "start": "07:00",
+      "end": "19:30",
+      "crosses_midnight": false,
+      "available": true
+     }
+    ],
+    "unavailable": [
+     {
+      "date": "2026-02-04",
+      "reason": "not available / out sick"
+     },
+     {
+      "date": "2026-02-06",
+      "reason": "not available / out sick"
+     },
+     {
+      "date": "2026-02-16",
+      "reason": "not available / out sick"
+     }
+    ],
+    "notes": [
+     {
+      "date": "2026-02-03",
+      "text": "HC"
+     }
+    ]
+   },
+   {
+    "name": "PERSON1, X",
+    "contact": [
+     "C: 555-2287",
+     "P: TXT"
+    ],
+    "shifts": [
+     {
+      "date": "2026-01-22",
+      "code": "APP",
+      "shift_type": "night",
+      "category": "location",
+      "meaning": "LJ OBGYN APP C (Triage/PP)",
+      "start": "19:30",
+      "end": "08:00",
+      "crosses_midnight": true,
+      "available": true
+     },
+     {
+      "date": "2026-01-24",
+      "code": "NTAS",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "NTAS",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-01-28",
+      "code": "bc",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Birth Center",
+      "start": "07:30",
+      "end": "20:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-01-31",
+      "code": "BC",
+      "shift_type": "night",
+      "category": "location",
+      "meaning": "Birth Center",
+      "start": "19:30",
+      "end": "08:00",
+      "crosses_midnight": true,
+      "available": true
+     },
+     {
+      "date": "2026-02-02",
+      "code": "*",
+      "shift_type": "day",
+      "category": "unknown",
+      "meaning": null,
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-02-02",
+      "code": "MOS",
+      "shift_type": "midshift",
+      "category": "location",
+      "meaning": "Medical Office South",
+      "start": "13:00",
+      "end": "17:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-02-05",
+      "code": "UL",
+      "shift_type": "day",
+      "category": "unknown",
+      "meaning": null,
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-02-06",
+      "code": "BDay",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "Birthday request (off)",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-02-09",
+      "code": "A",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "Available / on-call pool",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-02-10",
+      "code": "RB",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "RB / V\u00eda Tiz\u00f3n",
+      "start": "07:00",
+      "end": "16:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-02-14",
+      "code": "*",
+      "shift_type": "day",
+      "category": "unknown",
+      "meaning": null,
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-02-17",
+      "code": "T",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Triage",
+      "start": "07:30",
+      "end": "18:00",
+      "crosses_midnight": false,
+      "available": true
+     }
+    ],
+    "unavailable": [],
+    "notes": [
+     {
+      "date": "2026-02-08",
+      "text": "3"
+     },
+     {
+      "date": "2026-02-17",
+      "text": "T 2"
+     },
+     {
+      "date": "2026-02-18",
+      "text": "7"
+     },
+     {
+      "date": null,
+      "text": "note 1"
+     }
+    ]
+   },
+   {
+    "name": "PERSON2, X",
+    "contact": [
+     "C: 555-3681",
+     "P: TXT"
+    ],
+    "shifts": [
+     {
+      "date": "2026-01-23",
+      "code": "NRP",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "NRP course (Neonatal Resuscitation Program)",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-01-24",
+      "code": "ENC",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Encinitas",
+      "start": "07:00",
+      "end": "16:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-01-26",
+      "code": "NRP",
+      "shift_type": "night",
+      "category": "status",
+      "meaning": "NRP course (Neonatal Resuscitation Program)",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-01-31",
+      "code": "NTAS",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "NTAS",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-02-01",
+      "code": "BDay",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "Birthday request (off)",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-02-02",
+      "code": "T",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Triage",
+      "start": "07:30",
+      "end": "18:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-02-05",
+      "code": "CNV",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Convoy",
+      "start": "08:00",
+      "end": "17:00",
+      "crosses_midnight": false,
+      "available": true
+     }
+    ],
+    "unavailable": [],
+    "notes": [
+     {
+      "date": "2026-02-07",
+      "text": "4.5"
+     },
+     {
+      "date": "2026-02-14",
+      "text": "zz9"
+     },
+     {
+      "date": "2026-02-16",
+      "text": "True"
+     },
+     {
+      "date": "2026-01-23",
+      "text": "C"
+     }
+    ]
+   },
+   {
+    "name": "PERSON3, X",
+    "contact": [
+     "C: 555-5138",
+     "P: TXT"
+    ],
+    "shifts": [
+     {
+      "date": "2026-01-25",
+      "code": "T",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Triage",
+      "start": "07:30",
+      "end": "18:00",
+      "crosses_midnight": false,
+      "available": false
+     },
+     {
+      "date": "2026-01-27",
+      "code": "T",
+      "shift_type": "night",
+      "category": "location",
+      "meaning": "Triage",
+      "start": "07:30",
+      "end": "18:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-01-30",
+      "code": "NRP",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "NRP course (Neonatal Resuscitation Program)",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-01-31",
+      "code": "T",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Triage",
+      "start": "07:30",
+      "end": "18:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-02-01",
+      "code": "CNV",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Convoy",
+      "start": "08:00",
+      "end": "17:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-02-13",
+      "code": "BDay",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "Birthday request (off)",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-02-14",
+      "code": "T",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Triage",
+      "start": "07:30",
+      "end": "18:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-02-16",
+      "code": "UL",
+      "shift_type": "night",
+      "category": "unknown",
+      "meaning": null,
+      "start": "19:30",
+      "end": "08:00",
+      "crosses_midnight": true,
+      "available": true
+     },
+     {
+      "date": "2026-02-18",
+      "code": "x",
+      "shift_type": "day",
+      "category": "unknown",
+      "meaning": null,
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     }
+    ],
+    "unavailable": [
+     {
+      "date": "2026-01-24",
+      "reason": "not available / out sick"
+     },
+     {
+      "date": "2026-01-25",
+      "reason": "not available / out sick"
+     }
+    ],
+    "notes": [
+     {
+      "date": "2026-01-22",
+      "text": "long free text here"
+     },
+     {
+      "date": "2026-02-14",
+      "text": "T 2"
+     },
+     {
+      "date": "2026-01-31",
+      "text": "HC"
+     }
+    ]
+   }
+  ],
+  "warnings": [
+   "'April 5 - May 2' (row 1) gives 4/2026, which cannot hold the day numbers in the DATE row"
+  ]
+ }
+}

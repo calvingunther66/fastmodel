@@ -1,0 +1,219 @@
+{
+ "Dec 20 - Jan 16, 27": {
+  "sheet": "Dec 20 - Jan 16, 27",
+  "title": "Dec 20 - Jan 16, 27",
+  "date_range": {
+   "start": "2027-12-20",
+   "end": "2028-01-16"
+  },
+  "people": [
+   {
+    "name": "PERSON0, X",
+    "contact": [
+     "C: 555-7597"
+    ],
+    "shifts": [
+     {
+      "date": "2027-12-21",
+      "code": "JD",
+      "shift_type": "night",
+      "category": "status",
+      "meaning": "Jury duty",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2027-12-22",
+      "code": "MC",
+      "shift_type": "night",
+      "category": "location",
+      "meaning": "Mid City",
+      "start": "19:30",
+      "end": "08:00",
+      "crosses_midnight": true,
+      "available": true
+     },
+     {
+      "date": "2027-12-24",
+      "code": "MC",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Mid City",
+      "start": "08:00",
+      "end": "17:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2027-12-25",
+      "code": "NRP",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "NRP course (Neonatal Resuscitation Program)",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2027-12-26",
+      "code": "RB",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "RB / V\u00eda Tiz\u00f3n",
+      "start": "07:00",
+      "end": "16:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2027-12-27",
+      "code": "MOS",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Medical Office South",
+      "start": "08:00",
+      "end": "12:00",
+      "crosses_midnight": false,
+      "available": true,
+      "split_day": true
+     },
+     {
+      "date": "2027-12-27",
+      "code": "NTAS",
+      "shift_type": "midshift",
+      "category": "location",
+      "meaning": "NTAS",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true,
+      "split_day": true
+     },
+     {
+      "date": "2027-12-28",
+      "code": "R",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "Request (requested day)",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2028-01-02",
+      "code": "MOS",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Medical Office South",
+      "start": "08:00",
+      "end": "17:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2028-01-03",
+      "code": "OK",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "Available / on-call pool",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2028-01-06",
+      "code": "CNV",
+      "shift_type": "night",
+      "category": "location",
+      "meaning": "Convoy",
+      "start": "19:30",
+      "end": "08:00",
+      "crosses_midnight": true,
+      "available": true
+     },
+     {
+      "date": "2028-01-10",
+      "code": "VLJ",
+      "shift_type": "night",
+      "category": "location",
+      "meaning": "Villa La Jolla",
+      "start": "19:30",
+      "end": "08:00",
+      "crosses_midnight": true,
+      "available": true
+     },
+     {
+      "date": "2028-01-15",
+      "code": "bc",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Birth Center",
+      "start": "07:30",
+      "end": "20:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2028-01-16",
+      "code": "zz",
+      "shift_type": "day",
+      "category": "unknown",
+      "meaning": null,
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": false
+     }
+    ],
+    "unavailable": [
+     {
+      "date": "2028-01-16",
+      "reason": "not available / out sick"
+     }
+    ],
+    "notes": [
+     {
+      "date": "2027-12-31",
+      "text": "3"
+     },
+     {
+      "date": "2028-01-08",
+      "text": "3"
+     },
+     {
+      "date": "2028-01-11",
+      "text": "3"
+     },
+     {
+      "date": "2028-01-12",
+      "text": "4.5"
+     },
+     {
+      "date": null,
+      "text": "note 0"
+     }
+    ]
+   }
+  ],
+  "warnings": [
+   "date axis disagrees with the DAY row (4/28 columns match) \u2014 check the month and year in the title 'Dec 20 - Jan 16, 27' (sheet name)"
+  ]
+ },
+ "Empty template": {
+  "sheet": "Empty template",
+  "title": "Empty template",
+  "date_range": {
+   "start": "2026-01-05",
+   "end": "2026-01-05"
+  },
+  "people": [],
+  "warnings": [
+   "could not read a month from the title 'Empty template' (sheet name); assuming January \u2014 check the date range"
+  ]
+ }
+}

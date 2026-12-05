@@ -1,0 +1,187 @@
+{
+ "Tab 26": {
+  "sheet": "Tab 26",
+  "title": "April 5 - May 2",
+  "date_range": {
+   "start": "2024-04-28",
+   "end": "2024-05-25"
+  },
+  "people": [
+   {
+    "name": "PERSON0, X",
+    "contact": [
+     "C: 555-7819",
+     "P: TXT"
+    ],
+    "shifts": [
+     {
+      "date": "2024-04-28",
+      "code": "OK",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "Available / on-call pool",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2024-04-30",
+      "code": "T",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Triage",
+      "start": "07:30",
+      "end": "18:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2024-05-01",
+      "code": "NTAS",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "NTAS",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true,
+      "split_day": true
+     },
+     {
+      "date": "2024-05-01",
+      "code": "NTAS",
+      "shift_type": "midshift",
+      "category": "location",
+      "meaning": "NTAS",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true,
+      "split_day": true
+     },
+     {
+      "date": "2024-05-07",
+      "code": "E",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "Education",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2024-05-11",
+      "code": "R",
+      "shift_type": "night",
+      "category": "status",
+      "meaning": "Request (requested day)",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2024-05-16",
+      "code": "HC",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Hillcrest",
+      "start": "07:00",
+      "end": "19:30",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2024-05-19",
+      "code": "R",
+      "shift_type": "night",
+      "category": "status",
+      "meaning": "Request (requested day)",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2024-05-20",
+      "code": "HC",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Hillcrest",
+      "start": "07:00",
+      "end": "19:30",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2024-05-22",
+      "code": "*",
+      "shift_type": "night",
+      "category": "unknown",
+      "meaning": null,
+      "start": "19:30",
+      "end": "08:00",
+      "crosses_midnight": true,
+      "available": true
+     },
+     {
+      "date": "2024-05-23",
+      "code": "bc",
+      "shift_type": "night",
+      "category": "location",
+      "meaning": "Birth Center",
+      "start": "19:30",
+      "end": "08:00",
+      "crosses_midnight": true,
+      "available": true
+     }
+    ],
+    "unavailable": [
+     {
+      "date": "2024-04-29",
+      "reason": "not available / out sick"
+     },
+     {
+      "date": "2024-05-09",
+      "reason": "not available / out sick"
+     },
+     {
+      "date": "2024-05-17",
+      "reason": "not available / out sick"
+     }
+    ],
+    "notes": [
+     {
+      "date": "2024-05-21",
+      "text": "7"
+     },
+     {
+      "date": null,
+      "text": "note 0"
+     },
+     {
+      "date": null,
+      "text": "away"
+     }
+    ]
+   }
+  ],
+  "warnings": [
+   "title 'April 5 - May 2' (row 1) states no usable year; the DAY row matches 2024, using that instead of 2026"
+  ]
+ },
+ "Empty template": {
+  "sheet": "Empty template",
+  "title": "Empty template",
+  "date_range": {
+   "start": "2026-01-05",
+   "end": "2026-01-05"
+  },
+  "people": [],
+  "warnings": [
+   "could not read a month from the title 'Empty template' (sheet name); assuming January \u2014 check the date range"
+  ]
+ }
+}

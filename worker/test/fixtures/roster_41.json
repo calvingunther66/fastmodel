@@ -1,0 +1,941 @@
+{
+ "Dec 20 - Jan 16, 27": {
+  "sheet": "Dec 20 - Jan 16, 27",
+  "title": "Dec 20 - Jan 16, 27",
+  "date_range": {
+   "start": "2027-12-08",
+   "end": "2028-01-05"
+  },
+  "people": [
+   {
+    "name": "PERSON0, X",
+    "contact": [
+     "C: 555-4644"
+    ],
+    "shifts": [
+     {
+      "date": "2027-12-09",
+      "code": "NRP",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "NRP course (Neonatal Resuscitation Program)",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2027-12-12",
+      "code": "MC",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Mid City",
+      "start": "08:00",
+      "end": "17:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2027-12-14",
+      "code": "BC",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Birth Center",
+      "start": "07:30",
+      "end": "20:00",
+      "crosses_midnight": false,
+      "available": false
+     },
+     {
+      "date": "2027-12-18",
+      "code": "BC",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Birth Center",
+      "start": "07:30",
+      "end": "20:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2027-12-19",
+      "code": "HC",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Hillcrest",
+      "start": "07:00",
+      "end": "19:30",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2027-12-21",
+      "code": "HC",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Hillcrest",
+      "start": "07:00",
+      "end": "19:30",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2027-12-22",
+      "code": "BC",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Birth Center",
+      "start": "07:30",
+      "end": "20:00",
+      "crosses_midnight": false,
+      "available": false
+     },
+     {
+      "date": "2027-12-26",
+      "code": "R",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "Request (requested day)",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2027-12-26",
+      "code": "BC",
+      "shift_type": "midshift",
+      "category": "location",
+      "meaning": "Birth Center",
+      "start": "07:30",
+      "end": "20:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2027-12-27",
+      "code": "ENC",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Encinitas",
+      "start": "07:00",
+      "end": "16:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2027-12-29",
+      "code": "x",
+      "shift_type": "day",
+      "category": "unknown",
+      "meaning": null,
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2027-12-30",
+      "code": "JD",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "Jury duty",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2027-12-30",
+      "code": "CV",
+      "shift_type": "midshift",
+      "category": "location",
+      "meaning": "Convoy",
+      "start": "13:00",
+      "end": "17:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2028-01-04",
+      "code": "H",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "Holiday",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2028-01-05",
+      "code": "T",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Triage",
+      "start": "07:30",
+      "end": "18:00",
+      "crosses_midnight": false,
+      "available": true
+     }
+    ],
+    "unavailable": [
+     {
+      "date": "2027-12-14",
+      "reason": "not available / out sick"
+     },
+     {
+      "date": "2027-12-22",
+      "reason": "not available / out sick"
+     },
+     {
+      "date": "2027-12-28",
+      "reason": "not available / out sick"
+     }
+    ],
+    "notes": [
+     {
+      "date": "2027-12-21",
+      "text": "C"
+     }
+    ]
+   },
+   {
+    "name": "PERSON1, X",
+    "contact": [
+     "C: 555-7226"
+    ],
+    "shifts": [
+     {
+      "date": "2027-12-16",
+      "code": "H",
+      "shift_type": "night",
+      "category": "status",
+      "meaning": "Holiday",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2027-12-17",
+      "code": "E",
+      "shift_type": "midshift",
+      "category": "status",
+      "meaning": "Education",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2027-12-23",
+      "code": "VLJ",
+      "shift_type": "night",
+      "category": "location",
+      "meaning": "Villa La Jolla",
+      "start": "19:30",
+      "end": "08:00",
+      "crosses_midnight": true,
+      "available": true
+     },
+     {
+      "date": "2027-12-25",
+      "code": "MC",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Mid City",
+      "start": "08:00",
+      "end": "17:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2027-12-27",
+      "code": "x",
+      "shift_type": "day",
+      "category": "unknown",
+      "meaning": null,
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2027-12-28",
+      "code": "RB",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "RB / V\u00eda Tiz\u00f3n",
+      "start": "07:00",
+      "end": "16:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2028-01-01",
+      "code": "JD",
+      "shift_type": "night",
+      "category": "status",
+      "meaning": "Jury duty",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2028-01-05",
+      "code": "T",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Triage",
+      "start": "07:30",
+      "end": "18:00",
+      "crosses_midnight": false,
+      "available": true
+     }
+    ],
+    "unavailable": [
+     {
+      "date": "2028-01-03",
+      "reason": "not available / out sick"
+     }
+    ],
+    "notes": [
+     {
+      "date": "2027-12-12",
+      "text": "4.5"
+     },
+     {
+      "date": null,
+      "text": "note 1"
+     }
+    ]
+   },
+   {
+    "name": "PERSON2, X",
+    "contact": [
+     "C: 555-6146",
+     "P: TXT"
+    ],
+    "shifts": [
+     {
+      "date": "2027-12-08",
+      "code": "x",
+      "shift_type": "midshift",
+      "category": "unknown",
+      "meaning": null,
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2027-12-10",
+      "code": "BDay",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "Birthday request (off)",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2027-12-13",
+      "code": "T",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Triage",
+      "start": "07:30",
+      "end": "18:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2027-12-15",
+      "code": "V",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "Vacation",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true,
+      "approved": true
+     },
+     {
+      "date": "2027-12-16",
+      "code": "OK",
+      "shift_type": "night",
+      "category": "status",
+      "meaning": "Available / on-call pool",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2027-12-20",
+      "code": "x",
+      "shift_type": "day",
+      "category": "unknown",
+      "meaning": null,
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2027-12-24",
+      "code": "H",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "Holiday",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2027-12-26",
+      "code": "*",
+      "shift_type": "night",
+      "category": "unknown",
+      "meaning": null,
+      "start": "19:30",
+      "end": "08:00",
+      "crosses_midnight": true,
+      "available": true
+     }
+    ],
+    "unavailable": [
+     {
+      "date": "2027-12-25",
+      "reason": "not available / out sick"
+     },
+     {
+      "date": "2028-01-04",
+      "reason": "not available / out sick"
+     }
+    ],
+    "notes": []
+   },
+   {
+    "name": "PERSON3, X",
+    "contact": [
+     "C: 555-0860"
+    ],
+    "shifts": [
+     {
+      "date": "2027-12-08",
+      "code": "x",
+      "shift_type": "day",
+      "category": "unknown",
+      "meaning": null,
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2027-12-10",
+      "code": "*",
+      "shift_type": "day",
+      "category": "unknown",
+      "meaning": null,
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2027-12-11",
+      "code": "*",
+      "shift_type": "day",
+      "category": "unknown",
+      "meaning": null,
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2027-12-13",
+      "code": "E",
+      "shift_type": "night",
+      "category": "status",
+      "meaning": "Education",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2027-12-14",
+      "code": "T",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Triage",
+      "start": "07:30",
+      "end": "18:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2027-12-15",
+      "code": "BC",
+      "shift_type": "midshift",
+      "category": "location",
+      "meaning": "Birth Center",
+      "start": "07:30",
+      "end": "20:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2027-12-18",
+      "code": "RB",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "RB / V\u00eda Tiz\u00f3n",
+      "start": "07:00",
+      "end": "16:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2027-12-22",
+      "code": "VLJ",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Villa La Jolla",
+      "start": "08:00",
+      "end": "17:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2027-12-24",
+      "code": "T",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Triage",
+      "start": "07:30",
+      "end": "18:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2027-12-25",
+      "code": "R",
+      "shift_type": "night",
+      "category": "status",
+      "meaning": "Request (requested day)",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2028-01-03",
+      "code": "zz",
+      "shift_type": "day",
+      "category": "unknown",
+      "meaning": null,
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": false
+     },
+     {
+      "date": "2028-01-05",
+      "code": "CV",
+      "shift_type": "night",
+      "category": "location",
+      "meaning": "Convoy",
+      "start": "19:30",
+      "end": "08:00",
+      "crosses_midnight": true,
+      "available": true
+     }
+    ],
+    "unavailable": [
+     {
+      "date": "2028-01-03",
+      "reason": "not available / out sick"
+     }
+    ],
+    "notes": [
+     {
+      "date": "2027-12-14",
+      "text": "T 2"
+     },
+     {
+      "date": null,
+      "text": "note 3"
+     },
+     {
+      "date": null,
+      "text": "away"
+     }
+    ]
+   },
+   {
+    "name": "PERSON4, X",
+    "contact": [
+     "C: 555-1502"
+    ],
+    "shifts": [
+     {
+      "date": "2027-12-09",
+      "code": "NRP",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "NRP course (Neonatal Resuscitation Program)",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2027-12-10",
+      "code": "VLJ",
+      "shift_type": "night",
+      "category": "location",
+      "meaning": "Villa La Jolla",
+      "start": "19:30",
+      "end": "08:00",
+      "crosses_midnight": true,
+      "available": true
+     },
+     {
+      "date": "2027-12-16",
+      "code": "MC",
+      "shift_type": "night",
+      "category": "location",
+      "meaning": "Mid City",
+      "start": "19:30",
+      "end": "08:00",
+      "crosses_midnight": true,
+      "available": true
+     },
+     {
+      "date": "2027-12-19",
+      "code": "APP",
+      "shift_type": "midshift",
+      "category": "location",
+      "meaning": "LJ OBGYN APP C (Triage/PP)",
+      "start": "06:30",
+      "end": "19:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2027-12-21",
+      "code": "T",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Triage",
+      "start": "07:30",
+      "end": "18:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2027-12-22",
+      "code": "ENC",
+      "shift_type": "midshift",
+      "category": "location",
+      "meaning": "Encinitas",
+      "start": "13:00",
+      "end": "17:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2027-12-23",
+      "code": "MC",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Mid City",
+      "start": "08:00",
+      "end": "17:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2027-12-24",
+      "code": "A",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "Available / on-call pool",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2027-12-25",
+      "code": "BDay",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "Birthday request (off)",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2027-12-27",
+      "code": "UL",
+      "shift_type": "day",
+      "category": "unknown",
+      "meaning": null,
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2028-01-02",
+      "code": "A",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "Available / on-call pool",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2028-01-04",
+      "code": "BC",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Birth Center",
+      "start": "07:30",
+      "end": "20:00",
+      "crosses_midnight": false,
+      "available": true
+     }
+    ],
+    "unavailable": [
+     {
+      "date": "2027-12-26",
+      "reason": "not available / out sick"
+     }
+    ],
+    "notes": [
+     {
+      "date": "2027-12-08",
+      "text": "3"
+     },
+     {
+      "date": "2027-12-11",
+      "text": "long free text here"
+     },
+     {
+      "date": "2027-12-15",
+      "text": "long free text here"
+     },
+     {
+      "date": "2028-01-04",
+      "text": "BC6"
+     },
+     {
+      "date": null,
+      "text": "note 4"
+     },
+     {
+      "date": "2027-12-21",
+      "text": "HC"
+     }
+    ]
+   },
+   {
+    "name": "PERSON5, X",
+    "contact": [
+     "C: 555-7911"
+    ],
+    "shifts": [
+     {
+      "date": "2027-12-08",
+      "code": "T",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Triage",
+      "start": "07:30",
+      "end": "18:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2027-12-09",
+      "code": "ENC",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Encinitas",
+      "start": "07:00",
+      "end": "16:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2027-12-11",
+      "code": "bc",
+      "shift_type": "night",
+      "category": "location",
+      "meaning": "Birth Center",
+      "start": "19:30",
+      "end": "08:00",
+      "crosses_midnight": true,
+      "available": true
+     },
+     {
+      "date": "2027-12-14",
+      "code": "H",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "Holiday",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2027-12-16",
+      "code": "BC",
+      "shift_type": "midshift",
+      "category": "location",
+      "meaning": "Birth Center",
+      "start": "07:30",
+      "end": "20:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2027-12-17",
+      "code": "MOS",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Medical Office South",
+      "start": "08:00",
+      "end": "17:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2027-12-19",
+      "code": "H",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "Holiday",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2027-12-20",
+      "code": "RB",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "RB / V\u00eda Tiz\u00f3n",
+      "start": "07:00",
+      "end": "16:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2027-12-21",
+      "code": "MC",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Mid City",
+      "start": "08:00",
+      "end": "17:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2027-12-28",
+      "code": "bc",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Birth Center",
+      "start": "07:30",
+      "end": "20:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2028-01-01",
+      "code": "CNV",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Convoy",
+      "start": "08:00",
+      "end": "12:00",
+      "crosses_midnight": false,
+      "available": true,
+      "split_day": true
+     },
+     {
+      "date": "2028-01-01",
+      "code": "MC",
+      "shift_type": "midshift",
+      "category": "location",
+      "meaning": "Mid City",
+      "start": "13:00",
+      "end": "17:00",
+      "crosses_midnight": false,
+      "available": true,
+      "split_day": true
+     },
+     {
+      "date": "2028-01-02",
+      "code": "bc",
+      "shift_type": "night",
+      "category": "location",
+      "meaning": "Birth Center",
+      "start": "19:30",
+      "end": "08:00",
+      "crosses_midnight": true,
+      "available": true
+     }
+    ],
+    "unavailable": [],
+    "notes": [
+     {
+      "date": "2028-01-04",
+      "text": "7"
+     },
+     {
+      "date": "2027-12-08",
+      "text": "HC"
+     },
+     {
+      "date": "2027-12-14",
+      "text": "x"
+     }
+    ]
+   }
+  ],
+  "warnings": [
+   "date axis disagrees with the DAY row (0/28 columns match) \u2014 check the month and year in the title 'Dec 20 - Jan 16, 27' (sheet name)"
+  ]
+ },
+ "Empty template": {
+  "sheet": "Empty template",
+  "title": "Empty template",
+  "date_range": {
+   "start": "2026-01-05",
+   "end": "2026-01-05"
+  },
+  "people": [],
+  "warnings": [
+   "could not read a month from the title 'Empty template' (sheet name); assuming January \u2014 check the date range"
+  ]
+ }
+}

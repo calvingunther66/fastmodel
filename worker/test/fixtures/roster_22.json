@@ -1,0 +1,432 @@
+{
+ "Tab 22": {
+  "sheet": "Tab 22",
+  "title": "WorkingSept13 - Oct 10,  (4)",
+  "date_range": {
+   "start": "2026-09-02",
+   "end": "2026-09-29"
+  },
+  "people": [
+   {
+    "name": "PERSON0, X",
+    "contact": [
+     "C: 555-5663"
+    ],
+    "shifts": [
+     {
+      "date": "2026-09-06",
+      "code": "HC",
+      "shift_type": "night",
+      "category": "location",
+      "meaning": "Hillcrest",
+      "start": "19:30",
+      "end": "08:00",
+      "crosses_midnight": true,
+      "available": true
+     },
+     {
+      "date": "2026-09-13",
+      "code": "NRP",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "NRP course (Neonatal Resuscitation Program)",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-09-16",
+      "code": "BDay",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "Birthday request (off)",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-09-17",
+      "code": "R",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "Request (requested day)",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-09-17",
+      "code": "VLJ",
+      "shift_type": "midshift",
+      "category": "location",
+      "meaning": "Villa La Jolla",
+      "start": "13:00",
+      "end": "17:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-09-21",
+      "code": "MC",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Mid City",
+      "start": "08:00",
+      "end": "17:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-09-23",
+      "code": "E",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "Education",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-09-28",
+      "code": "T",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Triage",
+      "start": "07:30",
+      "end": "18:00",
+      "crosses_midnight": false,
+      "available": true
+     }
+    ],
+    "unavailable": [],
+    "notes": [
+     {
+      "date": "2026-09-05",
+      "text": "zz9"
+     },
+     {
+      "date": "2026-09-28",
+      "text": "T 2"
+     },
+     {
+      "date": null,
+      "text": "note 0"
+     },
+     {
+      "date": null,
+      "text": "away"
+     }
+    ]
+   },
+   {
+    "name": "PERSON1, X",
+    "contact": [
+     "C: 555-2808",
+     "P: TXT"
+    ],
+    "shifts": [
+     {
+      "date": "2026-09-04",
+      "code": "BDay",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "Birthday request (off)",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-09-05",
+      "code": "BDay",
+      "shift_type": "night",
+      "category": "status",
+      "meaning": "Birthday request (off)",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-09-08",
+      "code": "NRP",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "NRP course (Neonatal Resuscitation Program)",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-09-10",
+      "code": "bc",
+      "shift_type": "night",
+      "category": "location",
+      "meaning": "Birth Center",
+      "start": "19:30",
+      "end": "08:00",
+      "crosses_midnight": true,
+      "available": true
+     },
+     {
+      "date": "2026-09-12",
+      "code": "BDay",
+      "shift_type": "night",
+      "category": "status",
+      "meaning": "Birthday request (off)",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-09-13",
+      "code": "CV",
+      "shift_type": "midshift",
+      "category": "location",
+      "meaning": "Convoy",
+      "start": "13:00",
+      "end": "17:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-09-14",
+      "code": "CV",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Convoy",
+      "start": "08:00",
+      "end": "17:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-09-17",
+      "code": "R",
+      "shift_type": "night",
+      "category": "status",
+      "meaning": "Request (requested day)",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-09-21",
+      "code": "MOS",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Medical Office South",
+      "start": "08:00",
+      "end": "12:00",
+      "crosses_midnight": false,
+      "available": true,
+      "split_day": true
+     },
+     {
+      "date": "2026-09-21",
+      "code": "BC",
+      "shift_type": "midshift",
+      "category": "location",
+      "meaning": "Birth Center",
+      "start": "07:30",
+      "end": "20:00",
+      "crosses_midnight": false,
+      "available": true,
+      "split_day": true
+     },
+     {
+      "date": "2026-09-29",
+      "code": "JD",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "Jury duty",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     }
+    ],
+    "unavailable": [
+     {
+      "date": "2026-09-27",
+      "reason": "not available / out sick"
+     }
+    ],
+    "notes": [
+     {
+      "date": null,
+      "text": "note 1"
+     },
+     {
+      "date": "2026-09-04",
+      "text": "x"
+     }
+    ]
+   },
+   {
+    "name": "PERSON2, X",
+    "contact": [
+     "C: 555-4159",
+     "P: TXT"
+    ],
+    "shifts": [
+     {
+      "date": "2026-09-05",
+      "code": "MC",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Mid City",
+      "start": "08:00",
+      "end": "17:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-09-09",
+      "code": "x",
+      "shift_type": "day",
+      "category": "unknown",
+      "meaning": null,
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-09-09",
+      "code": "ENC",
+      "shift_type": "midshift",
+      "category": "location",
+      "meaning": "Encinitas",
+      "start": "13:00",
+      "end": "17:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-09-10",
+      "code": "BC",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Birth Center",
+      "start": "07:30",
+      "end": "20:00",
+      "crosses_midnight": false,
+      "available": false
+     },
+     {
+      "date": "2026-09-15",
+      "code": "x",
+      "shift_type": "day",
+      "category": "unknown",
+      "meaning": null,
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-09-17",
+      "code": "JD",
+      "shift_type": "night",
+      "category": "status",
+      "meaning": "Jury duty",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-09-19",
+      "code": "OK",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "Available / on-call pool",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-09-21",
+      "code": "A",
+      "shift_type": "night",
+      "category": "status",
+      "meaning": "Available / on-call pool",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-09-22",
+      "code": "E",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "Education",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-09-23",
+      "code": "V",
+      "shift_type": "night",
+      "category": "status",
+      "meaning": "Vacation",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true,
+      "approved": false
+     },
+     {
+      "date": "2026-09-25",
+      "code": "CNV",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Convoy",
+      "start": "08:00",
+      "end": "17:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-09-27",
+      "code": "VLJ",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Villa La Jolla",
+      "start": "08:00",
+      "end": "17:00",
+      "crosses_midnight": false,
+      "available": true
+     }
+    ],
+    "unavailable": [
+     {
+      "date": "2026-09-10",
+      "reason": "not available / out sick"
+     }
+    ],
+    "notes": [
+     {
+      "date": null,
+      "text": "away"
+     }
+    ]
+   }
+  ],
+  "warnings": [
+   "date axis disagrees with the DAY row (0/28 columns match) \u2014 check the month and year in the title 'WorkingSept13 - Oct 10,  (4)' (row 1)"
+  ]
+ }
+}

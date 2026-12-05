@@ -1,0 +1,576 @@
+{
+ "Tab 16": {
+  "sheet": "Tab 16",
+  "title": "Feb 22 - Mar 21, 28",
+  "date_range": {
+   "start": "2028-01-28",
+   "end": "2028-02-24"
+  },
+  "people": [
+   {
+    "name": "PERSON0, X",
+    "contact": [
+     "C: 555-6709"
+    ],
+    "shifts": [
+     {
+      "date": "2028-01-28",
+      "code": "T",
+      "shift_type": "night",
+      "category": "location",
+      "meaning": "Triage",
+      "start": "07:30",
+      "end": "18:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2028-02-02",
+      "code": "RB",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "RB / V\u00eda Tiz\u00f3n",
+      "start": "07:00",
+      "end": "16:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2028-02-03",
+      "code": "bc",
+      "shift_type": "night",
+      "category": "location",
+      "meaning": "Birth Center",
+      "start": "19:30",
+      "end": "08:00",
+      "crosses_midnight": true,
+      "available": true
+     },
+     {
+      "date": "2028-02-05",
+      "code": "x",
+      "shift_type": "day",
+      "category": "unknown",
+      "meaning": null,
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2028-02-11",
+      "code": "NRP",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "NRP course (Neonatal Resuscitation Program)",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2028-02-12",
+      "code": "OK",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "Available / on-call pool",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2028-02-17",
+      "code": "T",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Triage",
+      "start": "07:30",
+      "end": "18:00",
+      "crosses_midnight": false,
+      "available": false
+     },
+     {
+      "date": "2028-02-19",
+      "code": "x",
+      "shift_type": "midshift",
+      "category": "unknown",
+      "meaning": null,
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2028-02-21",
+      "code": "A",
+      "shift_type": "night",
+      "category": "status",
+      "meaning": "Available / on-call pool",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2028-02-22",
+      "code": "x",
+      "shift_type": "day",
+      "category": "unknown",
+      "meaning": null,
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2028-02-24",
+      "code": "V",
+      "shift_type": "night",
+      "category": "status",
+      "meaning": "Vacation",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true,
+      "approved": false
+     }
+    ],
+    "unavailable": [
+     {
+      "date": "2028-02-17",
+      "reason": "not available / out sick"
+     }
+    ],
+    "notes": [
+     {
+      "date": null,
+      "text": "note 0"
+     },
+     {
+      "date": "2028-02-02",
+      "text": "C"
+     }
+    ]
+   },
+   {
+    "name": "PERSON1, X",
+    "contact": [
+     "C: 555-1161",
+     "P: TXT"
+    ],
+    "shifts": [
+     {
+      "date": "2028-02-01",
+      "code": "CV",
+      "shift_type": "night",
+      "category": "location",
+      "meaning": "Convoy",
+      "start": "19:30",
+      "end": "08:00",
+      "crosses_midnight": true,
+      "available": true
+     },
+     {
+      "date": "2028-02-03",
+      "code": "V",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "Vacation",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true,
+      "approved": true
+     },
+     {
+      "date": "2028-02-04",
+      "code": "T",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Triage",
+      "start": "07:30",
+      "end": "18:00",
+      "crosses_midnight": false,
+      "available": true,
+      "split_day": true
+     },
+     {
+      "date": "2028-02-04",
+      "code": "CNV",
+      "shift_type": "midshift",
+      "category": "location",
+      "meaning": "Convoy",
+      "start": "13:00",
+      "end": "17:00",
+      "crosses_midnight": false,
+      "available": true,
+      "split_day": true
+     },
+     {
+      "date": "2028-02-08",
+      "code": "H",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "Holiday",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2028-02-11",
+      "code": "V",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "Vacation",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true,
+      "approved": false
+     },
+     {
+      "date": "2028-02-14",
+      "code": "T",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Triage",
+      "start": "07:30",
+      "end": "18:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2028-02-17",
+      "code": "BC",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Birth Center",
+      "start": "07:30",
+      "end": "20:00",
+      "crosses_midnight": false,
+      "available": false
+     },
+     {
+      "date": "2028-02-18",
+      "code": "BC",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Birth Center",
+      "start": "07:30",
+      "end": "20:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2028-02-20",
+      "code": "T",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Triage",
+      "start": "07:30",
+      "end": "18:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2028-02-24",
+      "code": "bc",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Birth Center",
+      "start": "07:30",
+      "end": "20:00",
+      "crosses_midnight": false,
+      "available": true,
+      "split_day": true
+     },
+     {
+      "date": "2028-02-24",
+      "code": "HC",
+      "shift_type": "midshift",
+      "category": "location",
+      "meaning": "Hillcrest",
+      "start": "07:00",
+      "end": "19:30",
+      "crosses_midnight": false,
+      "available": true,
+      "split_day": true
+     }
+    ],
+    "unavailable": [
+     {
+      "date": "2028-02-17",
+      "reason": "not available / out sick"
+     }
+    ],
+    "notes": [
+     {
+      "date": "2028-02-19",
+      "text": "7"
+     }
+    ]
+   },
+   {
+    "name": "PERSON2, X",
+    "contact": [
+     "C: 555-5485"
+    ],
+    "shifts": [
+     {
+      "date": "2028-02-06",
+      "code": "MOS",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Medical Office South",
+      "start": "08:00",
+      "end": "12:00",
+      "crosses_midnight": false,
+      "available": true,
+      "split_day": true
+     },
+     {
+      "date": "2028-02-06",
+      "code": "ENC",
+      "shift_type": "midshift",
+      "category": "location",
+      "meaning": "Encinitas",
+      "start": "13:00",
+      "end": "17:00",
+      "crosses_midnight": false,
+      "available": true,
+      "split_day": true
+     },
+     {
+      "date": "2028-02-08",
+      "code": "E",
+      "shift_type": "night",
+      "category": "status",
+      "meaning": "Education",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2028-02-11",
+      "code": "E",
+      "shift_type": "night",
+      "category": "status",
+      "meaning": "Education",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2028-02-12",
+      "code": "HC",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Hillcrest",
+      "start": "07:00",
+      "end": "19:30",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2028-02-15",
+      "code": "NTAS",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "NTAS",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2028-02-23",
+      "code": "x",
+      "shift_type": "midshift",
+      "category": "unknown",
+      "meaning": null,
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     }
+    ],
+    "unavailable": [],
+    "notes": [
+     {
+      "date": "2028-02-12",
+      "text": "HC12"
+     },
+     {
+      "date": "2028-02-14",
+      "text": "True"
+     },
+     {
+      "date": "2028-02-21",
+      "text": "4.5"
+     }
+    ]
+   },
+   {
+    "name": "PERSON3, X",
+    "contact": [
+     "C: 555-7147",
+     "P: TXT"
+    ],
+    "shifts": [
+     {
+      "date": "2028-01-28",
+      "code": "H",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "Holiday",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2028-01-29",
+      "code": "*",
+      "shift_type": "day",
+      "category": "unknown",
+      "meaning": null,
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2028-02-03",
+      "code": "NTAS",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "NTAS",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2028-02-06",
+      "code": "HC",
+      "shift_type": "night",
+      "category": "location",
+      "meaning": "Hillcrest",
+      "start": "19:30",
+      "end": "08:00",
+      "crosses_midnight": true,
+      "available": true
+     },
+     {
+      "date": "2028-02-08",
+      "code": "E",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "Education",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2028-02-15",
+      "code": "T",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Triage",
+      "start": "07:30",
+      "end": "16:00",
+      "crosses_midnight": false,
+      "available": false
+     },
+     {
+      "date": "2028-02-16",
+      "code": "HC",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Hillcrest",
+      "start": "07:00",
+      "end": "19:30",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2028-02-17",
+      "code": "MOS",
+      "shift_type": "night",
+      "category": "location",
+      "meaning": "Medical Office South",
+      "start": "19:30",
+      "end": "08:00",
+      "crosses_midnight": true,
+      "available": true
+     },
+     {
+      "date": "2028-02-19",
+      "code": "NRP",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "NRP course (Neonatal Resuscitation Program)",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2028-02-19",
+      "code": "APP",
+      "shift_type": "midshift",
+      "category": "location",
+      "meaning": "LJ OBGYN APP C (Triage/PP)",
+      "start": "06:30",
+      "end": "19:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2028-02-21",
+      "code": "CNV",
+      "shift_type": "night",
+      "category": "location",
+      "meaning": "Convoy",
+      "start": "19:30",
+      "end": "08:00",
+      "crosses_midnight": true,
+      "available": true
+     }
+    ],
+    "unavailable": [
+     {
+      "date": "2028-02-15",
+      "reason": "not available / out sick"
+     }
+    ],
+    "notes": [
+     {
+      "date": "2028-02-20",
+      "text": "7"
+     },
+     {
+      "date": null,
+      "text": "note 3"
+     },
+     {
+      "date": "2028-01-28",
+      "text": "x"
+     },
+     {
+      "date": "2028-01-29",
+      "text": "HC"
+     }
+    ]
+   }
+  ],
+  "warnings": [
+   "'Feb 22 - Mar 21, 28' (row 1) gives 2/2028, which cannot hold the day numbers in the DATE row"
+  ]
+ }
+}

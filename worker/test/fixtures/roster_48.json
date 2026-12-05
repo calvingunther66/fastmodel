@@ -1,0 +1,626 @@
+{
+ "Tab 48": {
+  "sheet": "Tab 48",
+  "title": "Tab 48",
+  "date_range": {
+   "start": "2026-01-18",
+   "end": "2026-02-14"
+  },
+  "people": [
+   {
+    "name": "PERSON0, X",
+    "contact": [
+     "C: 555-7141",
+     "P: TXT"
+    ],
+    "shifts": [
+     {
+      "date": "2026-01-18",
+      "code": "bc",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Birth Center",
+      "start": "07:30",
+      "end": "20:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-01-20",
+      "code": "VLJ",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Villa La Jolla",
+      "start": "08:00",
+      "end": "17:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-01-21",
+      "code": "VLJ",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Villa La Jolla",
+      "start": "08:00",
+      "end": "17:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-01-25",
+      "code": "RB",
+      "shift_type": "night",
+      "category": "location",
+      "meaning": "RB / V\u00eda Tiz\u00f3n",
+      "start": "19:30",
+      "end": "08:00",
+      "crosses_midnight": true,
+      "available": true
+     },
+     {
+      "date": "2026-01-29",
+      "code": "JD",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "Jury duty",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-02-08",
+      "code": "NTAS",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "NTAS",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true,
+      "split_day": true
+     },
+     {
+      "date": "2026-02-08",
+      "code": "RB",
+      "shift_type": "midshift",
+      "category": "location",
+      "meaning": "RB / V\u00eda Tiz\u00f3n",
+      "start": "13:00",
+      "end": "17:00",
+      "crosses_midnight": false,
+      "available": true,
+      "split_day": true
+     },
+     {
+      "date": "2026-02-09",
+      "code": "BDay",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "Birthday request (off)",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-02-10",
+      "code": "MOS",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Medical Office South",
+      "start": "08:00",
+      "end": "17:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-02-11",
+      "code": "NRP",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "NRP course (Neonatal Resuscitation Program)",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-02-12",
+      "code": "UL",
+      "shift_type": "night",
+      "category": "unknown",
+      "meaning": null,
+      "start": "19:30",
+      "end": "08:00",
+      "crosses_midnight": true,
+      "available": true
+     },
+     {
+      "date": "2026-02-14",
+      "code": "*",
+      "shift_type": "night",
+      "category": "unknown",
+      "meaning": null,
+      "start": "19:30",
+      "end": "08:00",
+      "crosses_midnight": true,
+      "available": true
+     }
+    ],
+    "unavailable": [
+     {
+      "date": "2026-01-22",
+      "reason": "not available / out sick"
+     }
+    ],
+    "notes": [
+     {
+      "date": "2026-02-13",
+      "text": "True"
+     },
+     {
+      "date": "2026-01-20",
+      "text": "HC"
+     }
+    ]
+   },
+   {
+    "name": "PERSON1, X",
+    "contact": [
+     "C: 555-0678"
+    ],
+    "shifts": [
+     {
+      "date": "2026-01-19",
+      "code": "bc",
+      "shift_type": "night",
+      "category": "location",
+      "meaning": "Birth Center",
+      "start": "19:30",
+      "end": "08:00",
+      "crosses_midnight": true,
+      "available": true
+     },
+     {
+      "date": "2026-01-22",
+      "code": "JD",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "Jury duty",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-01-23",
+      "code": "NRP",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "NRP course (Neonatal Resuscitation Program)",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-01-24",
+      "code": "JD",
+      "shift_type": "night",
+      "category": "status",
+      "meaning": "Jury duty",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-01-25",
+      "code": "NTAS",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "NTAS",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-01-29",
+      "code": "bc",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Birth Center",
+      "start": "07:30",
+      "end": "20:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-01-31",
+      "code": "CV",
+      "shift_type": "night",
+      "category": "location",
+      "meaning": "Convoy",
+      "start": "19:30",
+      "end": "08:00",
+      "crosses_midnight": true,
+      "available": true
+     },
+     {
+      "date": "2026-02-02",
+      "code": "BC",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Birth Center",
+      "start": "07:30",
+      "end": "20:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-02-07",
+      "code": "R",
+      "shift_type": "midshift",
+      "category": "status",
+      "meaning": "Request (requested day)",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-02-09",
+      "code": "CNV",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Convoy",
+      "start": "08:00",
+      "end": "17:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-02-13",
+      "code": "E",
+      "shift_type": "midshift",
+      "category": "status",
+      "meaning": "Education",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     }
+    ],
+    "unavailable": [
+     {
+      "date": "2026-02-10",
+      "reason": "not available / out sick"
+     }
+    ],
+    "notes": [
+     {
+      "date": "2026-02-02",
+      "text": "BC6"
+     }
+    ]
+   },
+   {
+    "name": "PERSON2, X",
+    "contact": [
+     "C: 555-4789",
+     "P: TXT"
+    ],
+    "shifts": [
+     {
+      "date": "2026-01-25",
+      "code": "T",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Triage",
+      "start": "07:30",
+      "end": "18:00",
+      "crosses_midnight": false,
+      "available": false
+     },
+     {
+      "date": "2026-01-28",
+      "code": "JD",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "Jury duty",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-01-30",
+      "code": "MOS",
+      "shift_type": "night",
+      "category": "location",
+      "meaning": "Medical Office South",
+      "start": "19:30",
+      "end": "08:00",
+      "crosses_midnight": true,
+      "available": true
+     },
+     {
+      "date": "2026-01-31",
+      "code": "HC",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Hillcrest",
+      "start": "07:00",
+      "end": "19:30",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-02-04",
+      "code": "T",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Triage",
+      "start": "07:30",
+      "end": "18:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-02-06",
+      "code": "CV",
+      "shift_type": "night",
+      "category": "location",
+      "meaning": "Convoy",
+      "start": "19:30",
+      "end": "08:00",
+      "crosses_midnight": true,
+      "available": true
+     },
+     {
+      "date": "2026-02-08",
+      "code": "T",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Triage",
+      "start": "07:30",
+      "end": "18:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-02-10",
+      "code": "APP",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "LJ OBGYN APP C (Triage/PP)",
+      "start": "06:30",
+      "end": "19:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-02-11",
+      "code": "E",
+      "shift_type": "night",
+      "category": "status",
+      "meaning": "Education",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-02-14",
+      "code": "JD",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "Jury duty",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-02-14",
+      "code": "CV",
+      "shift_type": "midshift",
+      "category": "location",
+      "meaning": "Convoy",
+      "start": "13:00",
+      "end": "17:00",
+      "crosses_midnight": false,
+      "available": true
+     }
+    ],
+    "unavailable": [
+     {
+      "date": "2026-01-25",
+      "reason": "not available / out sick"
+     }
+    ],
+    "notes": []
+   },
+   {
+    "name": "PERSON3, X",
+    "contact": [
+     "C: 555-5064",
+     "P: TXT"
+    ],
+    "shifts": [
+     {
+      "date": "2026-01-18",
+      "code": "T",
+      "shift_type": "midshift",
+      "category": "location",
+      "meaning": "Triage",
+      "start": "07:30",
+      "end": "16:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-01-19",
+      "code": "A",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "Available / on-call pool",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-01-20",
+      "code": "APP",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "LJ OBGYN APP C (Triage/PP)",
+      "start": "06:30",
+      "end": "19:00",
+      "crosses_midnight": false,
+      "available": true,
+      "split_day": true
+     },
+     {
+      "date": "2026-01-20",
+      "code": "RB",
+      "shift_type": "midshift",
+      "category": "location",
+      "meaning": "RB / V\u00eda Tiz\u00f3n",
+      "start": "13:00",
+      "end": "17:00",
+      "crosses_midnight": false,
+      "available": true,
+      "split_day": true
+     },
+     {
+      "date": "2026-01-21",
+      "code": "HC",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Hillcrest",
+      "start": "07:00",
+      "end": "19:30",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-01-24",
+      "code": "BC",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Birth Center",
+      "start": "07:30",
+      "end": "20:00",
+      "crosses_midnight": false,
+      "available": false
+     },
+     {
+      "date": "2026-01-26",
+      "code": "E",
+      "shift_type": "night",
+      "category": "status",
+      "meaning": "Education",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-01-28",
+      "code": "ENC",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Encinitas",
+      "start": "07:00",
+      "end": "16:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-02-01",
+      "code": "ENC",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Encinitas",
+      "start": "07:00",
+      "end": "16:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-02-04",
+      "code": "E",
+      "shift_type": "night",
+      "category": "status",
+      "meaning": "Education",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-02-05",
+      "code": "JD",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "Jury duty",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2026-02-11",
+      "code": "RB",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "RB / V\u00eda Tiz\u00f3n",
+      "start": "07:00",
+      "end": "16:00",
+      "crosses_midnight": false,
+      "available": true
+     }
+    ],
+    "unavailable": [
+     {
+      "date": "2026-01-24",
+      "reason": "not available / out sick"
+     },
+     {
+      "date": "2026-01-25",
+      "reason": "not available / out sick"
+     },
+     {
+      "date": "2026-02-09",
+      "reason": "not available / out sick"
+     },
+     {
+      "date": "2026-02-14",
+      "reason": "not available / out sick"
+     }
+    ],
+    "notes": []
+   }
+  ],
+  "warnings": [
+   "could not read a month from the title 'Tab 48' (sheet name); assuming January \u2014 check the date range"
+  ]
+ },
+ "Empty template": {
+  "sheet": "Empty template",
+  "title": "Empty template",
+  "date_range": {
+   "start": "2026-01-05",
+   "end": "2026-01-05"
+  },
+  "people": [],
+  "warnings": [
+   "could not read a month from the title 'Empty template' (sheet name); assuming January \u2014 check the date range"
+  ]
+ }
+}

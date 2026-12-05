@@ -1,0 +1,218 @@
+{
+ "WorkingSept13 - Oct 10,  (4)": {
+  "sheet": "WorkingSept13 - Oct 10,  (4)",
+  "title": "WorkingSept13 - Oct 10,  (4)",
+  "date_range": {
+   "start": "2025-09-14",
+   "end": "2025-09-27"
+  },
+  "people": [
+   {
+    "name": "PERSON0, X",
+    "contact": [
+     "C: 555-3914",
+     "P: TXT"
+    ],
+    "shifts": [
+     {
+      "date": "2025-09-14",
+      "code": "bc",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Birth Center",
+      "start": "07:30",
+      "end": "20:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2025-09-22",
+      "code": "OK",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "Available / on-call pool",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2025-09-25",
+      "code": "H",
+      "shift_type": "night",
+      "category": "status",
+      "meaning": "Holiday",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2025-09-26",
+      "code": "BDay",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "Birthday request (off)",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     }
+    ],
+    "unavailable": [
+     {
+      "date": "2025-09-20",
+      "reason": "not available / out sick"
+     }
+    ],
+    "notes": []
+   },
+   {
+    "name": "PERSON1, X",
+    "contact": [
+     "C: 555-8748",
+     "P: TXT"
+    ],
+    "shifts": [
+     {
+      "date": "2025-09-17",
+      "code": "T",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Triage",
+      "start": "07:30",
+      "end": "18:00",
+      "crosses_midnight": false,
+      "available": false
+     },
+     {
+      "date": "2025-09-20",
+      "code": "E",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "Education",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2025-09-26",
+      "code": "HC",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Hillcrest",
+      "start": "07:00",
+      "end": "19:30",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2025-09-27",
+      "code": "CNV",
+      "shift_type": "midshift",
+      "category": "location",
+      "meaning": "Convoy",
+      "start": "13:00",
+      "end": "17:00",
+      "crosses_midnight": false,
+      "available": true
+     }
+    ],
+    "unavailable": [
+     {
+      "date": "2025-09-14",
+      "reason": "not available / out sick"
+     },
+     {
+      "date": "2025-09-17",
+      "reason": "not available / out sick"
+     }
+    ],
+    "notes": [
+     {
+      "date": "2025-09-26",
+      "text": "HC12"
+     }
+    ]
+   },
+   {
+    "name": "PERSON2, X",
+    "contact": [
+     "C: 555-8068",
+     "P: TXT"
+    ],
+    "shifts": [
+     {
+      "date": "2025-09-16",
+      "code": "CNV",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Convoy",
+      "start": "08:00",
+      "end": "17:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2025-09-20",
+      "code": "HC",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Hillcrest",
+      "start": "07:00",
+      "end": "19:30",
+      "crosses_midnight": false,
+      "available": true,
+      "split_day": true
+     },
+     {
+      "date": "2025-09-20",
+      "code": "T",
+      "shift_type": "midshift",
+      "category": "location",
+      "meaning": "Triage",
+      "start": "07:30",
+      "end": "18:00",
+      "crosses_midnight": false,
+      "available": true,
+      "split_day": true
+     },
+     {
+      "date": "2025-09-22",
+      "code": "H",
+      "shift_type": "night",
+      "category": "status",
+      "meaning": "Holiday",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2025-09-27",
+      "code": "V",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "Vacation",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true,
+      "approved": false
+     }
+    ],
+    "unavailable": [],
+    "notes": [
+     {
+      "date": null,
+      "text": "note 2"
+     }
+    ]
+   }
+  ],
+  "warnings": [
+   "title 'WorkingSept13 - Oct 10,  (4)' (sheet name) states no usable year; the DAY row matches 2025, using that instead of 2026"
+  ]
+ }
+}

@@ -1,0 +1,298 @@
+{
+ "April 5 - May 2": {
+  "sheet": "April 5 - May 2",
+  "title": "April 5 - May 2",
+  "date_range": {
+   "start": "2027-04-16",
+   "end": "2027-04-29"
+  },
+  "people": [
+   {
+    "name": "PERSON0, X",
+    "contact": [
+     "C: 555-8670",
+     "P: TXT"
+    ],
+    "shifts": [
+     {
+      "date": "2027-04-24",
+      "code": "BC",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Birth Center",
+      "start": "07:30",
+      "end": "20:00",
+      "crosses_midnight": false,
+      "available": false
+     },
+     {
+      "date": "2027-04-27",
+      "code": "CNV",
+      "shift_type": "midshift",
+      "category": "location",
+      "meaning": "Convoy",
+      "start": "13:00",
+      "end": "17:00",
+      "crosses_midnight": false,
+      "available": true
+     }
+    ],
+    "unavailable": [
+     {
+      "date": "2027-04-24",
+      "reason": "not available / out sick"
+     }
+    ],
+    "notes": []
+   },
+   {
+    "name": "PERSON1, X",
+    "contact": [
+     "C: 555-4899"
+    ],
+    "shifts": [
+     {
+      "date": "2027-04-18",
+      "code": "R",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "Request (requested day)",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2027-04-19",
+      "code": "V",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "Vacation",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true,
+      "approved": false
+     },
+     {
+      "date": "2027-04-19",
+      "code": "x",
+      "shift_type": "midshift",
+      "category": "unknown",
+      "meaning": null,
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2027-04-27",
+      "code": "BC",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Birth Center",
+      "start": "07:30",
+      "end": "20:00",
+      "crosses_midnight": false,
+      "available": false
+     }
+    ],
+    "unavailable": [
+     {
+      "date": "2027-04-27",
+      "reason": "not available / out sick"
+     }
+    ],
+    "notes": [
+     {
+      "date": null,
+      "text": "note 1"
+     }
+    ]
+   },
+   {
+    "name": "PERSON2, X",
+    "contact": [
+     "C: 555-2103",
+     "P: TXT"
+    ],
+    "shifts": [
+     {
+      "date": "2027-04-21",
+      "code": "CNV",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Convoy",
+      "start": "08:00",
+      "end": "17:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2027-04-25",
+      "code": "BC",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Birth Center",
+      "start": "07:30",
+      "end": "20:00",
+      "crosses_midnight": false,
+      "available": true,
+      "split_day": true
+     },
+     {
+      "date": "2027-04-25",
+      "code": "CNV",
+      "shift_type": "midshift",
+      "category": "location",
+      "meaning": "Convoy",
+      "start": "13:00",
+      "end": "17:00",
+      "crosses_midnight": false,
+      "available": true,
+      "split_day": true
+     }
+    ],
+    "unavailable": [],
+    "notes": []
+   },
+   {
+    "name": "PERSON3, X",
+    "contact": [
+     "C: 555-1113",
+     "P: TXT"
+    ],
+    "shifts": [
+     {
+      "date": "2027-04-16",
+      "code": "VLJ",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Villa La Jolla",
+      "start": "08:00",
+      "end": "17:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2027-04-17",
+      "code": "HC",
+      "shift_type": "night",
+      "category": "location",
+      "meaning": "Hillcrest",
+      "start": "19:30",
+      "end": "08:00",
+      "crosses_midnight": true,
+      "available": true
+     },
+     {
+      "date": "2027-04-18",
+      "code": "APP",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "LJ OBGYN APP C (Triage/PP)",
+      "start": "06:30",
+      "end": "19:00",
+      "crosses_midnight": false,
+      "available": true,
+      "split_day": true
+     },
+     {
+      "date": "2027-04-18",
+      "code": "VLJ",
+      "shift_type": "midshift",
+      "category": "location",
+      "meaning": "Villa La Jolla",
+      "start": "13:00",
+      "end": "17:00",
+      "crosses_midnight": false,
+      "available": true,
+      "split_day": true
+     },
+     {
+      "date": "2027-04-19",
+      "code": "MOS",
+      "shift_type": "day",
+      "category": "location",
+      "meaning": "Medical Office South",
+      "start": "08:00",
+      "end": "17:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2027-04-21",
+      "code": "OK",
+      "shift_type": "midshift",
+      "category": "status",
+      "meaning": "Available / on-call pool",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2027-04-22",
+      "code": "x",
+      "shift_type": "night",
+      "category": "unknown",
+      "meaning": null,
+      "start": "19:30",
+      "end": "08:00",
+      "crosses_midnight": true,
+      "available": true
+     },
+     {
+      "date": "2027-04-23",
+      "code": "BDay",
+      "shift_type": "night",
+      "category": "status",
+      "meaning": "Birthday request (off)",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2027-04-25",
+      "code": "NRP",
+      "shift_type": "day",
+      "category": "status",
+      "meaning": "NRP course (Neonatal Resuscitation Program)",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2027-04-25",
+      "code": "CV",
+      "shift_type": "midshift",
+      "category": "location",
+      "meaning": "Convoy",
+      "start": "13:00",
+      "end": "17:00",
+      "crosses_midnight": false,
+      "available": true
+     },
+     {
+      "date": "2027-04-28",
+      "code": "OK",
+      "shift_type": "night",
+      "category": "status",
+      "meaning": "Available / on-call pool",
+      "start": null,
+      "end": null,
+      "crosses_midnight": false,
+      "available": true
+     }
+    ],
+    "unavailable": [],
+    "notes": []
+   }
+  ],
+  "warnings": [
+   "title 'April 5 - May 2' (sheet name) states no usable year; the DAY row matches 2027, using that instead of 2026"
+  ]
+ }
+}

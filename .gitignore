@@ -22,3 +22,7 @@ data/
 # Local automation inbox — ignore dropped spreadsheets, keep the README
 inbox/*
 !inbox/README.md
+
+worker/node_modules/
+worker/.wrangler/
+worker/.dev.vars
