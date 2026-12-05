@@ -22,6 +22,11 @@ export class Scheduler extends DurableObject<Env> {
 
 export default {
   async fetch(request: Request, env: Env): Promise<Response> {
+    // Never run with the Python default password: stay closed until both secrets exist.
+    if (!env.APP_PASSWORD || !env.SECRET_KEY) {
+      return new Response(JSON.stringify({ detail: "not configured: set the APP_PASSWORD and SECRET_KEY secrets" }),
+        { status: 503, headers: { "content-type": "application/json" } });
+    }
     const stub = env.SCHEDULER.get(env.SCHEDULER.idFromName("main"));
     return stub.fetch(request);
   },
