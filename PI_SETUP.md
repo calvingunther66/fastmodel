@@ -1,5 +1,8 @@
 # Pi setup & handoff guide
 
+> **Update:** the app can also run serverless on Cloudflare Workers (`docs/CLOUDFLARE.md`, `worker/`). This Pi setup remains the supported fallback — keep the tunnel and the Pi as they are until the Worker has been verified.
+
+
 > **Who this is for:** an assistant (or person) setting this project up **fresh on
 > the Raspberry Pi 5** with no prior chat history. It is written so you can go from
 > a clean Pi to a working, public `https://scheduler.calvingunther.com` without

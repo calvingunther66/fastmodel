@@ -32,6 +32,7 @@ Two layers:
 | **`docs/ACCOUNTS.md`** | Accounts, roles & capabilities, member self-service, and where it lives in code. |
 | **`docs/AUTOMATION.md`** | Agent ingestion: API tokens, the inbox, the `/claude-mcp` MCP endpoint, scheduling, and the security model. |
 | **`docs/DECISIONS.md`** | Decisions made with the owner, rationale, and the list of **open items / future work**. |
+| **`docs/CLOUDFLARE.md`** | **Worker deployment** — the TypeScript port in `worker/` that serves the whole app from a Cloudflare Durable Object at `schedule.calvingunther.com` (+ `scheduler.*` alias), migration from a Pi backup, cut-over, differences from the Pi, testing. |
 | **`DOCKER.md`** | **Primary deploy:** single container bundling the app + cloudflared tunnel, exposed at `scheduler.calvingunther.com` (no open ports). Includes data persistence + backup. |
 | **`DEPLOY_QUICKSTART.md`** | Alternative bare-metal Pi deploy (venv + systemd + Caddy). |
 | **`SERVER.md`** | Deploy reference — env vars, HTTPS/Caddy, systemd, and the *why*. |
@@ -86,6 +87,9 @@ web/                       React + Vite frontend (built to web/dist)
                              +generator), Roster, Users, Insights (equity), Activity
   src/api.js, utils.js     fetch wrapper, date/colour helpers
 
+worker/                    TypeScript Cloudflare Worker port of everything above (see
+                             docs/CLOUDFLARE.md): src/ mirrors schedule_extractor/ + server/,
+                             test/ holds golden tests generated from the Python code
 tests/                     pytest (113 tests) — run with `python -m pytest`
 tools/make_sample.py       generate a synthetic workbook for the generic layout
 docs/                      detailed documentation (see table above)
@@ -120,9 +124,13 @@ Full Pi/deploy instructions: **`SERVER.md`**.
 
 ### Tests
 ```bash
-python -m pytest            # 113 tests; all should pass
+python -m pytest            # all should pass
 cd web && npm run build     # frontend must compile
+cd worker && npm test && npx tsc --noEmit   # Worker port; golden tests vs. the Python code
 ```
+If you change Python behaviour, regenerate the golden fixtures
+(`python tools/make_golden.py`, `make_golden_engine.py`, `make_golden_http.py`, with
+`PYTHONPATH=.` and a scratch `DATA_DIR`) and port the change to `worker/src/`.
 
 ## How the data flows
 

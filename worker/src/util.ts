@@ -78,3 +78,27 @@ export class HttpError extends Error {
     super(typeof detail === "string" ? detail : JSON.stringify(detail));
   }
 }
+
+/** Python int(x) for JSON-ish values (raises ValueError like Python) */
+export function pyInt(v: J): number {
+  if (typeof v === "boolean") return v ? 1 : 0;
+  if (typeof v === "number") {
+    if (!Number.isFinite(v)) throw new ValueError("cannot convert float to integer");
+    return Math.trunc(v);
+  }
+  if (typeof v === "string" && /^\s*[+-]?\d+\s*$/.test(v)) return parseInt(v, 10);
+  throw new ValueError(`invalid literal for int(): ${JSON.stringify(v)}`);
+}
+
+/** Python float(x) for JSON-ish values; TypeError for null/objects */
+export function pyFloat(v: J): number {
+  if (typeof v === "boolean") return v ? 1 : 0;
+  if (typeof v === "number") return v;
+  if (typeof v === "string") {
+    const t = v.trim();
+    if (/^[+-]?(\d+\.?\d*|\.\d+)([eE][+-]?\d+)?$/.test(t)) return Number(t);
+    if (/^[+-]?(inf|infinity|nan)$/i.test(t)) return Number(t.replace(/inf(inity)?/i, "Infinity").replace(/nan/i, "NaN"));
+    throw new ValueError(`could not convert string to float: ${JSON.stringify(v)}`);
+  }
+  throw new TypeError("float() argument must be a string or a real number");
+}

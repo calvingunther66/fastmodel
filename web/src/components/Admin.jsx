@@ -136,12 +136,14 @@ export default function Admin({ schedule, onChange }) {
         <div className="auto-panel">
           <h3>Autonomous ingestion</h3>
           <p className="muted">
-            Drop/sync your Excel files into the inbox and the latest is ingested
-            (idempotently). An agent can do this on a schedule via the MCP endpoint.
+            The latest workbook is ingested idempotently (added / updated / unchanged).
+            On the Pi, drop or sync files into the inbox; on the Cloudflare Worker, push them
+            with an API token (<code>POST /api/automation/upload</code> or the MCP
+            <code>ingest_workbook</code> tool).
           </p>
           <ul className="auto-stats">
-            <li><span>Inbox</span><code>{auto.inbox}</code></li>
-            <li><span>Spreadsheets waiting</span><strong>{auto.spreadsheets}</strong></li>
+            <li><span>Source</span><code>{auto.inbox}</code></li>
+            <li><span>Spreadsheets on file</span><strong>{auto.spreadsheets}</strong></li>
             <li><span>Periods ingested</span><strong>{(auto.periods_ingested || []).length}</strong></li>
             {auto.last && <li><span>Last run</span>
               <span>{auto.last.status} · {auto.last.file} · {new Date(auto.last.at).toLocaleString()}</span></li>}

@@ -1,5 +1,8 @@
 # Docker + Cloudflare Tunnel
 
+> **Update:** a Cloudflare Worker port (`worker/`, `docs/CLOUDFLARE.md`) can replace this container. This Docker/tunnel deployment stays valid as the fallback.
+
+
 Run the whole thing as **one container** that holds both the web app and the
 **cloudflared** daemon. cloudflared dials *out* to Cloudflare and securely
 tunnels `scheduler.calvingunther.com` to the app — so **no router ports, no
